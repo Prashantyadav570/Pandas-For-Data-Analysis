@@ -83,8 +83,6 @@ This notebook demonstrates the core features of the **Pandas** library using sim
 
 ---
 
----
-
 ## 📚 Skills Demonstrated
 
 - Data Cleaning
@@ -110,5 +108,3 @@ After completing this notebook, I will be able to:
 - Merge multiple datasets
 - Analyze date-based data
 - Prepare datasets for data analysis projects
----
-
