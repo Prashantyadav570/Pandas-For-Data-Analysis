@@ -4,10 +4,10 @@ A beginner-friendly Pandas notebook that covers the most commonly used data anal
 ---
 
 ## 📌 Project Overview
-
 This notebook demonstrates the core features of the **Pandas** library using simple datasets. It includes everything from creating DataFrames to filtering data, handling missing values, grouping, merging, and working with dates.
 
 
+---
 ## 🚀 Topics Covered
 
 ### 📍 DataFrame Basics
